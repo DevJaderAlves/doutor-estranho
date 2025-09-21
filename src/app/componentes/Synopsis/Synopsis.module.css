@@ -1,0 +1,19 @@
+/* fundo da seção */
+.surface { background: var(--panel); }
+
+/* wrapper para espaçamento do título e conteúdo */
+.wrap h2 { margin: 0 0 10px; }
+
+/* texto */
+.synopsis p {
+  color: #d7d7df;
+  margin: 0;
+}
+
+/* botões/CTAs */
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}

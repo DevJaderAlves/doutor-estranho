@@ -1,0 +1,66 @@
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(10, 10, 14, .7);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, .06);
+}
+
+.wrap {
+    max-width: var(--maxw);
+    margin: auto;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    letter-spacing: .3px
+}
+
+.brand i {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--brand)
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+    align-items: center
+}
+
+.menu a {
+    opacity: .85
+}
+
+.btn {
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: var(--brand);
+    box-shadow: var(--shadow);
+    font-weight: 600
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .18)
+}
+
+.menu a:hover {
+    opacity: 1
+}
+
+.btn:hover {
+    filter: brightness(1.08)
+}

@@ -1,0 +1,36 @@
+/* wrapper local só para espaçamentos do título/texto */
+.wrap h2 { margin: 0 0 6px; }
+.lead    { color: var(--muted); margin: 0 0 24px; }
+
+/* grid dos cards */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* card */
+.feature {
+  padding: 18px;
+  border: 1px dashed rgba(255, 255, 255, .16);
+  border-radius: 14px;
+  background: #161821;              /* dá contraste com o fundo */
+}
+.feature i {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--brand);
+  margin-bottom: 10px;
+}
+.feature h3 { margin: 6px 0 8px; }
+
+/* responsivo */
+@media (max-width: 900px) {
+  .features { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .features { grid-template-columns: 1fr; }
+}
